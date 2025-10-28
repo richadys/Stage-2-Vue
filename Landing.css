@@ -1,0 +1,43 @@
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 6rem 2rem 0 2rem;
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.hero-buttons {
+  margin-top: 2rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin: 0 1rem;
+  padding: 0.8em 1.5em;
+  background-color: #646cff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.cta-btn:hover {
+  background-color: #535bf2;
+}
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background-color: #646cff33;
+}
+
+.circle1 { width: 150px; height: 150px; top: -50px; left: 20%; }
+.circle2 { width: 200px; height: 200px; bottom: -50px; right: 15%; }
+
+.hero-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+}

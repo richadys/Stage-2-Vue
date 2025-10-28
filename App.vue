@@ -1,0 +1,28 @@
+<template>
+  <div id="app">
+    <Navbar />
+    <router-view />
+    <Footer />
+  </div>
+</template>
+
+<script>
+import Navbar from './components/Navbar.vue';
+import Footer from './components/Footer.vue';
+
+export default {
+  name: 'App',
+  components: { Navbar, Footer }
+}
+</script>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+#app {
+  text-align: center;
+}
+</style>
